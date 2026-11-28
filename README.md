@@ -1,0 +1,2 @@
+# japanworld-legal
+japanworld-legal
